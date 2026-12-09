@@ -1,5 +1,5 @@
 # fastapi
 maktabkhooneh fastapi course
-exercise_1 : 
+exercise_2 : 
 
 مدیریت هزینه‌ها با pydantic
